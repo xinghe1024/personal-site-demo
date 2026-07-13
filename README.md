@@ -8,7 +8,7 @@
 
 [点击查看 1 分 57 秒完整演示](demo/personal-site-demo.mp4)
 
-[下载或查看简体中文字幕](demo/personal-site-demo.zh-CN.srt)
+[下载或查看字幕](demo/personal-site-demo.zh-CN.srt)
 
 演示内容包含首页交互、项目展示、动态时间线、图库、文章系统、动画实验，以及后台登录与管理界面。
 
