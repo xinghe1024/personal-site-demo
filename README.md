@@ -2,7 +2,7 @@
 
 一个使用 Vue 3、FastAPI、MySQL、Redis 与 Docker Compose 构建的前后端分离个人网站，包含文章、项目、动态、图库、动画实验与后台内容管理功能。
 
-> 当前线上地址：www.exingh.com
+> 网站链接：www.exingh.com
 
 ## 演示视频
 
