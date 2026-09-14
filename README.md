@@ -93,7 +93,7 @@ flowchart TD
 
 所有公开 API 使用 `/api/v1/` 前缀。Nginx 是唯一对外入口，MySQL、Redis、Gateway 与业务服务仅在容器内部网络通信。
 
-更完整的设计说明见 [系统架构](docs/architecture.md) 与 [安全和测试](docs/security-and-testing.md)。
+更完整的设计说明见 [系统架构](docs/architecture.md).
 
 ## 关键设计思路
 
